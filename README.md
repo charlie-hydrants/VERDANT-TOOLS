@@ -2,6 +2,14 @@
 
 Private home for Verdant Trails agent planning, reusable skills, and their checks. Game code, assets, playable maps, and releases stay in [PROJECT-COLORADO](https://github.com/charlie-hydrants/PROJECT-COLORADO).
 
+## Where map work belongs
+
+- **VERDANT-TOOLS** owns the developer workflow: turn an idea into a treatment, establish believable geology and drainage, prove a real trial in-engine, build the route, and verify the playable candidate. Generative tools can assist the builder; they don't replace authored decisions.
+- **PROJECT-COLORADO** owns the game, canonical maps, terrain, assets, physics, releases, and Trailworks.
+- **Trailworks** is the player editor inside the game, not the primary map builder. Start with a well-authored foundation and give players meaningful ways to make it their own. Keep terrain and authored routes as the baseline; expose deliberate edits rather than treating every landform as a movable prop.
+
+See [the proposed handoff and first pilot](docs/agent-planning.md#proposed-handoff-from-a-working-map) for how the two workflows could meet.
+
 ## Start here
 
 - [Game Asset Modeling skill](.agents/skills/game-asset-modeling/SKILL.md)
