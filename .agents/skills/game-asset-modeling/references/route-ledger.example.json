@@ -1,0 +1,29 @@
+{
+  "stage": "treatment",
+  "length_m": 1360,
+  "vehicle_length_m": 4.8,
+  "encounters": [
+    {
+      "id": "stranded-bed",
+      "chapter": "west-bank",
+      "start_m": 95,
+      "end_m": 235,
+      "feature": "Two lobes of flood debris pinned against a bedrock spur",
+      "constraint": "Oblique entry changes wheel support before the rear leaves the gravel tongue",
+      "demand": "alternating tire placement",
+      "access": "mandatory, stock roster",
+      "practice_m": 76,
+      "recovery_m": 52,
+      "approach": "The first buried toe rises across the tread at 111 m.",
+      "crux": "Near 130 m the support transfers to a lower crown. The swale ends at the opposing lobe.",
+      "exit": "A broken slab carries the front while the rear remains in a pocket until 218 m.",
+      "shoulders": "The spur forms the inner edge. The low outer bank continues the deposit.",
+      "active_m": [[111, 151], [163, 218]],
+      "rests_m": [[151, 163]],
+      "player_view": "Forward chase at 95 m showing the first toe and the opening beyond it."
+    },
+    {"id": "jointed-shelf", "start_m": 315, "end_m": 387, "demand": "lateral exposure", "active_m": [[328, 376]]},
+    {"id": "scoured-lip", "start_m": 480, "end_m": 521, "demand": "breakover", "active_m": [[506, 510]], "standalone_reason": "One exposed lip requires a deliberate axle transition."},
+    {"id": "spring-return", "start_m": 1020, "end_m": 1288, "demand": "offset descent", "active_m": [[1050, 1134], [1160, 1260]]}
+  ]
+}
